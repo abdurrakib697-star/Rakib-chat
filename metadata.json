@@ -1,0 +1,6 @@
+{
+  "name": "Rakib Chat",
+  "description": "Native Android real-time messaging, friend network, group chat, status stories, and voice/video calling app supporting English and Bengali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
